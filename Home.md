@@ -12,3 +12,24 @@ You should only configure your bot with cryptocurrencies you believe in, because
 
 ![HODLv2 flowchart](https://user-images.githubusercontent.com/25501135/212938149-fdf7da6b-4d9e-4ba0-90d7-67193b15c076.svg)
 
+## START
+
+## VALIDATE VERSION
+
+## VALIDATE CONFIG
+
+## LOAD CONFIG
+
+## EXCHANGE DATA
+
+## CRITERIA
+
+## INITIATE TRADE
+
+## CHECK PROFITS
+
+## RESET
+
+After each iteration, the bot reset's itself by sleeping for a dynamic amount of seconds based on the amount of markets configured. This is to make sure the bot is not reaching rate-limits on the exchange it trades on.
+
+```amount_of_markets * 10```
