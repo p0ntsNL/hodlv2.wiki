@@ -27,6 +27,7 @@ You should only configure your bot with cryptocurrencies you believe in, because
 ## VALIDATE VERSION
 
 To encourage everyone to run the latest version of HODLv2, the installed version is checked against the latest GitHub release upon startup.
+
 If the installed version is not equal to the most recent release version, the bot is stopped.
 
 If you've cloned the code from git as stated in the documentation, all you have to run is `git pull` from the hodlv2 directory.
