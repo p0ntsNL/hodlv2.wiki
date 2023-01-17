@@ -14,6 +14,16 @@ You should only configure your bot with cryptocurrencies you believe in, because
 
 ## START
 
+### Load libraries
+
+### Load configuration
+
+### Configure logging
+
+### Configure notifications
+
+### Load configuration
+
 ## VALIDATE VERSION
 
 ## VALIDATE CONFIG
@@ -22,14 +32,48 @@ You should only configure your bot with cryptocurrencies you believe in, because
 
 ## EXCHANGE DATA
 
+### Get open orders
+
+### Get closed orders
+
+### Get balances
+
+### Get ticker data
+
 ## CRITERIA
+
+### Balance check
+
+### Max trades check
+
+### Trade value check
+
+### Next price reset check
+
+### Open orders check
 
 ## INITIATE TRADE
 
+### Initiate market open order
+
+### Initiate limit close order
+
+### Save data to database
+
+### Send push notifications
+
 ## CHECK PROFITS
+
+### Check closed orders
+
+### Calculate profit and fees
+
+### Save data to database
+
+### Send push notifications
 
 ## RESET
 
-After each iteration, the bot reset's itself by sleeping for a dynamic amount of seconds based on the amount of markets configured. This is to make sure the bot is not reaching rate-limits on the exchange it trades on.
+At the end of each iteration, the bot resets itself by sleeping for a dynamic amount of seconds based on the amount of markets configured. This is to make sure the bot is not reaching rate-limits on the exchange it trades on.
 
 ```amount_of_markets * 10```
