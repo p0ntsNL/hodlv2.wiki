@@ -77,3 +77,5 @@ You should only configure your bot with cryptocurrencies you believe in, because
 At the end of each iteration, the bot resets itself by sleeping for a dynamic amount of seconds based on the amount of markets configured. This is to make sure the bot is not reaching rate-limits on the exchange it trades on.
 
 ```amount_of_markets * 10```
+
+During this sleeping period, it is also the best time to stop the bot if you ever want to, so it is not in the middle of a trade when you make it stop.
