@@ -30,7 +30,7 @@ To encourage everyone to run the latest version of HODLv2, the installed version
 
 If the installed version is not equal to the most recent release version, the bot is stopped.
 
-If you've cloned the code from git as stated in the documentation, all you have to run is `git pull` from the hodlv2 directory.
+If you've cloned the code through git as stated in the [install documentation](https://github.com/p0ntsNL/hodlv2/wiki/Install), all you have to run is `git pull` from the hodlv2 directory to upgrade to the latest version. After that, you can run the bot again.
 
 ## VALIDATE CONFIG
 
