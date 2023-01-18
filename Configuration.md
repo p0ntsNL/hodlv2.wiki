@@ -90,11 +90,19 @@ LoggingSettings:
 
 ### ResetNextTradePrice
 
+Default: `0`
+
+This field represents the amount of days.
+
+Sometimes it can happen that the bot is stuck between selling the outstanding open orders, and initiating new orders because the next trade price is not reached yet. To make sure this does not happen for a longer period of time, you can reset the next trade price to force the bot to buy at the current price after a specific amount of time waiting.
+
+For example, if you configure `ResetNextTradePrice` to 1, the bot will reset the next trade price 24h after the latest update to the next trade price, forcing the bot to initiate a new trade right away.
+
 ## MongoDbSettings
 
 ### Host
 
-Default: localhost
+Default: `localhost`
 
 The host MongoDB is running on.
 
@@ -102,7 +110,7 @@ Note: Only change this when you know what you are doing.
 
 ### Port
 
-Default: 27017
+Default: `27017`
 
 The port MongoDB is running on.
 
@@ -114,7 +122,7 @@ Pushover makes it easy to get real-time notifications on your Android, iPhone, i
 
 ### PushoverEnabled
 
-Default: "false"
+Default: `"false"`
 
 Whether or not Pushover should be enabled.
 
@@ -126,7 +134,7 @@ For more information on how to create and receive Pushover API keys, please head
 
 ### LogLevel
 
-Default: INFO
+Default: `"INFO"`
 
 The loglevel decides which logs are send towards the locally saved logfile.
 
