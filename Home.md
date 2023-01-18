@@ -95,7 +95,7 @@ Several API calls are done towards the exchange to retrieve a number of differen
 
 A list of open orders is retrieved from the exchange, this list is used for:
 
-* [#Max trades check]
+* [Max trades check](#Max trades check)
 * [#Open orders check]
 
 ### Get closed orders
