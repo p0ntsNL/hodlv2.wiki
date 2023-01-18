@@ -94,19 +94,39 @@ LoggingSettings:
 
 ### Host
 
+Default: localhost
+
+The host MongoDB is running on.
+
+Note: Only change this when you know what you are doing.
+
 ### Port
+
+Default: 27017
+
+The port MongoDB is running on.
+
+Note: Only change this when you know what you are doing.
 
 ## PushoverSettings
 
+Pushover makes it easy to get real-time notifications on your Android, iPhone, iPad, and Desktop (Android Wear and Apple Watch, too!)
+
 ### PushoverEnabled
 
-### PushoverUserKey
+Default: "false"
 
-### PushoverAppToken
+Whether or not Pushover should be enabled.
+
+### PushoverUserKey & PushoverAppToken
+
+For more information on how to create and receive Pushover API keys, please head over to their [support](https://support.pushover.net/i175-how-do-i-get-an-api-or-application-token) website.
 
 ## LoggingSettings
 
 ### LogLevel
+
+Default: INFO
 
 The loglevel decides which logs are send towards the locally saved logfile.
 
