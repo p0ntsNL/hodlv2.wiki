@@ -84,7 +84,22 @@ LoggingSettings:
 
 ### PercOpen
 
+The percentage the next order should be set away from the entry, e.g. the percentage between entry and next trade you would like to see.
+
+Example:
+`1` = 1%
+Market entry: 10.000
+Next trade:   9900
+
 ### PercClose
+
+The percentage the closing order of a new trade should be set away from the entry, e.g. the percentage of profit you would like to see per trade.
+
+Example:
+`1` = 1%
+Market entry: 10.000
+Limit close:  10.100
+
 
 ### TakeProfitIn
 
@@ -96,6 +111,8 @@ BTC/USD example:
 * `USD` = quote
 
 Configure `BTC` to receive profits in `BTC`, configure `USD` to receive profits in `USD`.
+
+Please keep in mind that you can only compound (increase trade value over time) while taking profit in quote currency.
 
 ### ResetNextTradePrice
 
