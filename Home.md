@@ -197,10 +197,10 @@ Profit calculation is done after a successful trade.
 Profit (ProfitIn) can be taken in either base or quote currency, most of the time quote currency is used.
 
 Quote profit calculation:
-`(close_order["filled"] * close_order["price"]) - open_order["cost"]`
+```(close_order["filled"] * close_order["price"]) - open_order["cost"]```
 
 Base profit calculation:
-`open_order["filled"] - close_order["filled"]`
+```open_order["filled"] - close_order["filled"]```
 
 The fees are NOT subtracted from the profit, but get listed separately in the profit messages in both the logging and push. This is due to each exchange using their own way of spending and calculating fees. Binance for example uses their own BNB token to pay for fees.
 
