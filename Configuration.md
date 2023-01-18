@@ -88,15 +88,24 @@ LoggingSettings:
 
 ### TakeProfitIn
 
+HODLv2 allows you to take profit in either the base or quote currency.
+
+BTC/USD example:
+
+* `BTC` = base
+* `USD` = quote
+
+Configure `BTC` to receive profits in `BTC`, configure `USD` to receive profits in `USD`.
+
 ### ResetNextTradePrice
 
 Default: `0`
 
 This field represents the amount of days to wait for a next trade price reset.
 
-Sometimes it can happen that the bot is stuck between selling the outstanding open orders, and initiating new orders because the next trade price is not reached yet due to flat market conditions. To make sure this does not happen for a longer period of time, you can reset the next trade price to force the bot to buy at the current price after a specific amount of time without a new trade.
+Sometimes it can happen that the bot is stuck between selling the outstanding open orders, and initiating new orders because the next trade price is not reached yet due to flat market conditions. To make sure this does not happen for a longer period of time, you can reset the next trade price to force the bot to buy immediately.
 
-For example, if you configure `ResetNextTradePrice` to 1, the bot will reset the next trade price 24h after the latest update to the next trade price, forcing the bot to initiate a new trade right away.
+For example, if you configure `ResetNextTradePrice` to `1`, the bot will reset the next trade price 24 hours after the latest trade, forcing the bot to initiate a new trade immediately.
 
 ## MongoDbSettings
 
@@ -122,7 +131,7 @@ Pushover makes it easy to get real-time notifications on your Android, iPhone, i
 
 ### PushoverEnabled
 
-Default: `"false"`
+Default: `false`
 
 Whether or not Pushover should be enabled.
 
@@ -134,7 +143,7 @@ For more information on how to create and receive Pushover API keys, please head
 
 ### LogLevel
 
-Default: `"INFO"`
+Default: `INFO`
 
 The loglevel decides which logs are send towards the locally saved logfile.
 
