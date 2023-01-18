@@ -38,7 +38,7 @@ The INFO loglevel logs about 1.25MB per market, which means that if you've confi
 
 ```10 * 1.25MB * 30 = 375MB```
 
-Please keep in mind that the `DEBUG` level requires even more storage. If you would like to use less storage you should choose the `ERROR` loglevel to see only the errors and critical logs.
+Please keep in mind that the `DEBUG` level requires even more storage. If you would like to use less storage you should choose the `ERROR` loglevel to see only the `ERROR` and `CRITICAL` logs.
 
 ### Configure notifications
 
