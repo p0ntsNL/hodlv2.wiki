@@ -94,7 +94,7 @@ Default: `0`
 
 This field represents the amount of days to wait for a next trade price reset.
 
-Sometimes it can happen that the bot is stuck between selling the outstanding open orders, and initiating new orders because the next trade price is not reached yet due to flat market conditions. To make sure this does not happen for a longer period of time, you can reset the next trade price to force the bot to buy at the current price after a specific amount of time waiting.
+Sometimes it can happen that the bot is stuck between selling the outstanding open orders, and initiating new orders because the next trade price is not reached yet due to flat market conditions. To make sure this does not happen for a longer period of time, you can reset the next trade price to force the bot to buy at the current price after a specific amount of time without a new trade.
 
 For example, if you configure `ResetNextTradePrice` to 1, the bot will reset the next trade price 24h after the latest update to the next trade price, forcing the bot to initiate a new trade right away.
 
