@@ -6,7 +6,7 @@ The configuration of HODLv2 is very easy and straight forward, we intent to keep
 
 The configuration is hold by the `config/config.yaml` file, and can be changed at any time with your favorite (text) editor. 
 
-If you are configuring HODLv2 for the first time, you need to copy config/config.example.yaml to config/config.yaml first.
+If you are configuring HODLv2 for the first time, you need to copy `config/config.example.yaml` to `config/config.yaml` first.
 
 Changes to the configuration file are automatically picked up by the bot, no restart is required.
 
