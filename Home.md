@@ -90,7 +90,7 @@ If you've cloned the code through git as stated in the [install documentation](h
 
 If a push notification provider is configured and enabled, the system will push detailed trade notifications to your (mobile) devices.
 
-![trade_push_18-01-2023](https://user-images.githubusercontent.com/25501135/213135528-a17c274a-4529-4424-85e1-eacdc21ae4d2.jpeg)
+<img src="https://user-images.githubusercontent.com/25501135/213135528-a17c274a-4529-4424-85e1-eacdc21ae4d2.jpeg" height="50%" width="50%">
 
 ## CHECK PROFITS
 
