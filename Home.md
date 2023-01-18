@@ -158,8 +158,8 @@ If there are no open orders found, together with all the above (balance/max trad
 To enter the trade, a market order is created.
 
 * Market: BotSettings
-* Side: BotSettings[market]["Side"]
-* Trade value: BotSettings[market]["TradeValue"]
+* Side: `BotSettings[market]["Side"]`
+* Trade value: `BotSettings[market]["TradeValue"]`
 
 Note: This market order is only initiated, when either the "Next trade price check" or the "Open orders check" criteria is met.
 
@@ -168,9 +168,9 @@ Note: This market order is only initiated, when either the "Next trade price che
 Right after the market order, an opposing limit order is created.
 
 * Market: BotSettings
-* Side: Opposing side of BotSettings[market]["Side"]
+* Side: Opposing side of `BotSettings[market]["Side"]`
 * Trade value: The value used by the market entry.
-* Price: Market entry price + BotSettings[market]["PercClose"]%
+* Price: Market entry price + `BotSettings[market]["PercClose"]`%
 
 Note: This limit order is only initiated, when the market order was successfully made.
 
