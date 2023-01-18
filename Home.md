@@ -26,14 +26,14 @@ All bot actions are logged to `hodlv2/hodlv2.log` through the logging facility.
 
 The loglevel is configurable through the LoggingSettings [configuration](https://github.com/p0ntsNL/hodlv2/wiki/Configuration).
 
-The logging is automatically rotated at midnight, therefore if you are looking for logs on previous days you will have to check a specific logfile.
-Logfiles are kept for 30 days.
+The logging is automatically rotated at midnight, therefore if you are looking for logs of previous days you will have to check a specific logfile.
 
 ```
 hodlv2.log                          # active logfile
 hodlv2.log.<year>-<month>-<day>     # previous logfile
 ```
 
+Logfiles are kept for 30 days.
 The INFO loglevel logs about 1.25MB per market, which means that if you've configured 10 markets you will need around 376MB of storage for the logging.
 
 ```10 * 1.25MB * 30 = 375MB```
