@@ -68,23 +68,41 @@ LoggingSettings:
 
 ### Exchange
 
+The name of the exchange, conform the [supported exchanges](https://github.com/ccxt/ccxt/#supported-cryptocurrency-exchange-markets) list of ccxt.
+
+Example: `kraken` or `binance`
+
 ### ExchangeKey
 
 ### ExchangeSecret
 
 ### ExchangePassword
 
+Some exchanges require an additional password to be set like Coinbase and Okex, otherwise you can just leave this empty.
+
 ## BotSettings
 
 ### Side
 
+The side the bot should trade on.
+
+This should normally always be `buy`, that's what we believe in right...?
+
 ### MaxTrades
+
+The amount of open orders a market can have before it will pause and wait for the open orders to close (in profit) before initiating any new trades.
 
 ### TradeValue
 
+The amount of trade value (in quote) to use per trade.
+
+Example:
+* BTC/USD
+* `50` = 50 USD
+
 ### PercOpen
 
-The percentage the next order should be set away from the entry, e.g. the percentage between entry and next trade you would like to see.
+The percentage the next order should be set away from the entry, e.g. the percentage between entry and the next trade.
 
 Example:
 * `1` = 1%
@@ -93,7 +111,7 @@ Example:
 
 ### PercClose
 
-The percentage the closing order of a new trade should be set away from the entry, e.g. the percentage of profit you would like to see per trade.
+The percentage the closing order of a new trade should be set away from the entry, e.g. the percentage of profit you would like to receive per trade.
 
 Example:
 * `1` = 1%
