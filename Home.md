@@ -28,7 +28,7 @@ pyyaml     # yaml framework
 schema     # yaml config validator
 ```
 
-These libraries are loaded into the bot on startup, and some of them are reloaded every iteration.
+These libraries are loaded into the bot on startup, and some of them are reloaded on every iteration.
 
 ### Load configuration
 
