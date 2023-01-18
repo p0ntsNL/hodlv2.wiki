@@ -95,42 +95,88 @@ Several API calls are done towards the exchange to retrieve a number of differen
 
 A list of open orders is retrieved from the exchange, this list is used for:
 
-* [Max trades check](#Max trades check)
-* [#Open orders check]
+* CRITERIA: Max trades check
+* CRITERIA: Open orders check
 
 ### Get closed orders
 
 A list of recently closed orders is retrieved from the exchange, this list is used for:
 
-* [#CHECK PROFITS]
+* CHECK PROFITS: Check closed orders
 
 ### Get balances
 
+A list of all balances across the account is retrieved from the exchange, this list is used for:
+
+* CRITERIA: Balance check
+
 ### Get ticker data
+
+A list of ticker data is retrieved from the exchange, this list is used for:
+
+* CRITERIA: Trade value check
+* CRITERIA: Next price reset check
+* INITIATE TRADE: Initiate market open order
+* INITITATE TRADE: Initiate limit close order
 
 ## CRITERIA
 
 ### Balance check
 
+Checks whether or not the balance is sufficient for the upcoming trade.
+
+If the balance is not sufficient, the trade will not go through.
+
 ### Max trades check
 
 Checks if the open order count is higher than the maximum allowed trades for the market.
 
+If the count is equal or higher than the maximum allowed trades, the trade will not go through.
+
 ### Trade value check
 
-### Next price reset check
+Checks if the trade value configured in config.yaml is equal or more than the minimum required trade value for this specific market.
+
+If the trade value is not big enough, the trade will not go through.
+
+### Next trade price reset check
+
+Checks whether or not the next trade price is reached.
+
+If the next trade price is reached, together with all the above (balance/max trades/trade value)... a new order will be initiated.
 
 ### Open orders check
 
-Checks if there are any open orders, if not the bot is allowed to initiate a (new) trade.
+Checks if there are any open orders.
+
+If there are no open orders found, together with all the above (balance/max trades/trade value)... a new order will be initiated.
 
 ## INITIATE TRADE
 
 ### Initiate market open order
 
+To enter the trade, a market order is created.
+
+* Market: BotSettings
+* Side: BotSettings[market]["Side"]
+* Trade value: BotSettings[market]["TradeValue"]
+
+Note: This market order is only initiated, when either the "Next trade price check" or the "Open orders check" criteria is met.
+
 ### Initiate limit close order
 
+Right after the market order, an opposing limit order is created.
+
+* Market: BotSettings
+* Side: Opposing side of BotSettings[market]["Side"]
+* Trade value: The value used by the market entry.
+* Price: Market entry price + BotSettings[market]["PercClose"]%
+
+Note: This limit order is only initiated, when the market order was successfully made.
+
 ### Save data to database
+
+The data is saved into the database for data persistence, so whenever the bot is (re)started it can proceed where it was left the last time.
 
 ### Send push notifications
 
@@ -142,9 +188,25 @@ If a push notification provider is configured and enabled, the system will push 
 
 ### Check closed orders
 
+The closed orders are checked on their status, whenever they've been successfully closed the bot can start calculating profits.
+
 ### Calculate profit and fees
 
+Profit calculation is done after a successful trade.
+
+Profit (ProfitIn) can be taken in either base or quote currency, most of the time quote currency is used.
+
+Quote profit calculation:
+`(close_order["filled"] * close_order["price"]) - open_order["cost"]`
+
+Base profit calculation:
+`open_order["filled"] - close_order["filled"]`
+
+The fees are NOT subtracted from the profit, but get listed separately in the profit messages in both the logging and push. This is due to each exchange using their own way of spending and calculating fees. Binance for example uses their own BNB token to pay for fees.
+
 ### Save data to database
+
+The data is saved into the database for data persistence, this allowed aggregate calculations on profit and fees to be made.
 
 ### Send push notifications
 
