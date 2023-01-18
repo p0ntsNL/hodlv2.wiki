@@ -18,7 +18,23 @@ You should only configure your bot with cryptocurrencies you believe in, because
 
 ### Load libraries
 
+The bot requires a few extra none default python libraries for several use cases:
+
+```
+ccxt       # Crypto exchange trading library
+requests   # HTTP library
+pymongo    # MongoDB interaction tool
+pyyaml     # yaml framework
+schema     # yaml config validator
+```
+
+These libraries are loaded into the bot on startup, and some of them are reloaded every iteration.
+
 ### Load configuration
+
+The `config.yaml` file is loaded into the bot upon startup.
+
+It also reloads on every iteration, therefore updates to the configuration will be taken into account automatically on each new iteration. **This way the bot does not have to be restarted on config changes.**
 
 ### Configure logging
 
