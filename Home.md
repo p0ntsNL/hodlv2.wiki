@@ -212,6 +212,8 @@ The data is saved into the database for data persistence, this allowed aggregate
 
 If a push notification provider is configured, the system will push detailed profit notifications to your (mobile) devices.
 
+<img src="https://user-images.githubusercontent.com/25501135/213178673-6fd70563-2af9-47d5-adbe-b9e87a55869a.png" width="50%" height="50%">
+
 ## RESET
 
 At the end of each iteration, the bot resets itself by sleeping for a dynamic amount of seconds based on the amount of markets configured. This is to make sure the bot is not reaching rate-limits on the exchange it trades on.
