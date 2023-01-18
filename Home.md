@@ -1,5 +1,7 @@
 Welcome to the HODLv2 wiki!
 
+[Install](https://github.com/p0ntsNL/hodlv2/wiki/Install) | [Configuration](https://github.com/p0ntsNL/hodlv2/wiki/Configuration)
+
 # The Story
 
 I've tried many ways to increase the balance of my crypto portfolio without too much risk for quite some time now, i've used numerous trading bots, algorithms and premium signal services... and in the end I was always on the losing side. Eventually I thought of a simple mechanism myself, inspired by HODL (Hold On For Dear Life).
@@ -19,6 +21,22 @@ You should only configure your bot with cryptocurrencies you believe in, because
 ### Load configuration
 
 ### Configure logging
+
+All bot actions are logged to `hodlv2/hodlv2.log` through the logging facility.
+
+The loglevel is configurable through the LoggingSettings [configuration(https://github.com/p0ntsNL/hodlv2/wiki/Configuration).
+
+The logging is automatically rotated at midnight, therefore if you are looking for logs on previous days you will have to check a specific logfile.
+Logfiles are kept for 30 days.
+
+```
+hodlv2.log                          # active logfile
+hodlv2.log.<year>-<month>-<day>     # previous logfile
+```
+
+The INFO loglevel logs about 1.25MB per market, which means that if you've configured 10 markets you will need around 376MB of storage for the logging.
+
+```10 * 1.25MB * 30 = 375MB```
 
 ### Configure notifications
 
@@ -68,6 +86,10 @@ If you've cloned the code through git as stated in the [install documentation](h
 
 ### Send push notifications
 
+If a push notification provider is configured and enabled, the system will push detailed trade notifications to your (mobile) devices.
+
+![trade_push_18-01-2023](https://user-images.githubusercontent.com/25501135/213135528-a17c274a-4529-4424-85e1-eacdc21ae4d2.jpeg)
+
 ## CHECK PROFITS
 
 ### Check closed orders
@@ -77,6 +99,8 @@ If you've cloned the code through git as stated in the [install documentation](h
 ### Save data to database
 
 ### Send push notifications
+
+If a push notification provider is configured, the system will push detailed profit notifications to your (mobile) devices.
 
 ## RESET
 
