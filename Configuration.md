@@ -132,36 +132,38 @@ The loglevel decides which logs are send towards the locally saved logfile.
 
 #### DEBUG
 
+Receive all logging.
+
 Detailed information, typically of interest only when diagnosing problems.
 
 #### INFO (default)
 
-Confirmation that things are working as expected.
+Receive INFO, WARNING, ERROR and CRITICAL logging.
 
-Receive INFO / WARNING / ERROR and CRITICAL logging.
+Confirmation that things are working as expected.
 
 Example: `2023-01-18 14:46:44,541 | INFO | BTC/USD | OK: Next trade price reset is not required, next reset at 18-01-2023 16:34.`
 
 #### WARNING
 
-An indication that something unexpected happened, or indicative of some problem in the near future (e.g. ‘trade stopped’). The software is still working as expected.
+Receive WARNING, ERROR and CRITICAL logging.
 
-Receive WARNING / ERROR and CRITICAL logging.
+An indication that something unexpected happened, or indicative of some problem in the near future (e.g. ‘trade stopped’). The software is still working as expected.
 
 Example: `2023-01-18 12:26:73,682 | INFO | BTC/USD | Unable to retrieve open order details, trying again...`
 
 #### ERROR
 
-Due to a more serious problem, the software has not been able to perform some function.
-
 Receive ERROR and CRITICAL logging.
+
+Due to a more serious problem, the software has not been able to perform some function.
 
 Example: `2023-01-16 09:09:44,746 | ERROR | DOT/USD: Unable to retrieve order data from exchange.`
 
 #### CRITICAL
 
-A serious error, indicating that the program itself may be unable to continue running.
-
 Receive CRITICAL logging only.
+
+A serious error, indicating that the program itself may be unable to continue running.
 
 Example: `2023-01-17 12:11:31,001 | CRITICAL | Bot stopped! Configuration is not valid.`
