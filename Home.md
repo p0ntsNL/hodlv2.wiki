@@ -40,7 +40,7 @@ It also reloads on every iteration, therefore updates to the configuration will 
 
 All bot actions are logged to `hodlv2/hodlv2.log` through the logging facility.
 
-The loglevel is configurable through the `LoggingSettings` [configuration](https://github.com/p0ntsNL/hodlv2/wiki/Configuration).
+The loglevel is configurable through `LoggingSettings`.
 
 The logging is automatically rotated at midnight, therefore if you are looking for logs of previous days you will have to check a specific logfile.
 
