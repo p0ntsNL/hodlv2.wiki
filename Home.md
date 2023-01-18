@@ -33,10 +33,12 @@ hodlv2.log                          # active logfile
 hodlv2.log.<year>-<month>-<day>     # previous logfile
 ```
 
-Logfiles are kept for 30 days.
-The INFO loglevel logs about 1.25MB per market, which means that if you've configured 10 markets you will need around 376MB of storage for the logging.
+The default logfile `backupCount` is 30, which means logfiles are kept for 30 days.
+The INFO loglevel logs about 1.25MB per market, which means that if you've configured 10 markets you will need around 400MB of storage for the logging.
 
 ```10 * 1.25MB * 30 = 375MB```
+
+Please keep in mind that the `DEBUG` level requires even more storage. If you would like to use less storage you should choose the `ERROR` loglevel to see only the errors and critical logs.
 
 ### Configure notifications
 
