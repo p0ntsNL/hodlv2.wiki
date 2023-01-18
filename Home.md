@@ -58,6 +58,12 @@ Please keep in mind that the `DEBUG` level requires even more storage. If you wo
 
 ### Configure notifications
 
+The bot can send push notifications to your (mobile) devices through any of the supported providers.
+
+* [Pushover](https://pushover.net)
+
+The bot sends trade and profit updates.
+
 ### Load configuration
 
 ## VALIDATE VERSION
