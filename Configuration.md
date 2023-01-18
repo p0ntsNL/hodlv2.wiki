@@ -92,7 +92,7 @@ LoggingSettings:
 
 Default: `0`
 
-This field represents the amount of days.
+This field represents the amount of days to wait for a next trade price reset.
 
 Sometimes it can happen that the bot is stuck between selling the outstanding open orders, and initiating new orders because the next trade price is not reached yet. To make sure this does not happen for a longer period of time, you can reset the next trade price to force the bot to buy at the current price after a specific amount of time waiting.
 
