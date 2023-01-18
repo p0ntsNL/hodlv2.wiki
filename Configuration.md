@@ -66,15 +66,30 @@ LoggingSettings:
 
 ## ExchangeSettings
 
+HODLv2 needs certain permissions to be able to trade on your behalve, below are the requirements:
+
+* It needs to be able to query your balances
+* It needs to be able to query open and closed orders
+* It needs to be able to initiate orders
+* It does **NOT** require withdrawal access, please do **NOT** enable this!
+
+Please make sure to set the required permissions on your API keys before adding them to HODLv2.
+
+Note: It is recommended to use the IP whitelist option if your desired exchange allows this. Refer to the exchange API documentation for more information about this.
+
 ### Exchange
 
-The name of the exchange, conform the [supported exchanges](https://github.com/ccxt/ccxt/#supported-cryptocurrency-exchange-markets) list of ccxt.
+The name of the exchange which has to be listed in the [supported exchanges](https://github.com/ccxt/ccxt/#supported-cryptocurrency-exchange-markets) list of ccxt.
 
 Example: `kraken` or `binance`
 
 ### ExchangeKey
 
+The API key of your desired exchange. (Never share this with anyone)
+
 ### ExchangeSecret
+
+The API secret of your desired exchange. (Never share this with anyone)
 
 ### ExchangePassword
 
