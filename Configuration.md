@@ -7,3 +7,57 @@ The configuration is hold by the `config/config.yaml` file, and can be changed a
 Changes to the configuration file are automatically picked up by the bot, no restart is required.
 
 # Configuration structure
+
+```
+ExchangeSettings:
+  Exchange: ""
+  ExchangeKey: ""
+  ExchangeSecret: ""
+  ExchangePassword: ""
+
+BotSettings:
+  BTC/USD:
+    Side: ""
+    MaxTrades: 
+    TradeValue: 
+    PercOpen: 
+    PercClose: 
+    TakeProfitIn: ""
+    ResetNextTradePrice: 
+  DOT/USD:
+    Side: ""
+    MaxTrades: 
+    TradeValue: 
+    PercOpen: 
+    PercClose: 
+    TakeProfitIn: ""
+    ResetNextTradePrice:
+  EWT/USD:
+    Side: ""
+    MaxTrades: 
+    TradeValue: 
+    PercOpen: 
+    PercClose: 
+    TakeProfitIn: ""
+    ResetNextTradePrice: 
+  LINK/USD:
+    Side: ""
+    MaxTrades: 
+    TradeValue: 
+    PercOpen: 
+    PercClose: 
+    TakeProfitIn: ""
+    ResetNextTradePrice: 
+
+MongoDbSettings:
+  Host: ""
+  Port:
+
+PushoverSettings:
+  PushoverEnabled: ""
+  PushoverUserKey: ""
+  PushoverAppToken: ""
+
+LoggingSettings:
+  LogLevel: ""
+```
