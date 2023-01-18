@@ -87,18 +87,18 @@ LoggingSettings:
 The percentage the next order should be set away from the entry, e.g. the percentage between entry and next trade you would like to see.
 
 Example:
-`1` = 1%
-Market entry: 10.000
-Next trade:   9900
+* `1` = 1%
+* Market entry: 10.000
+* Next trade:   9900
 
 ### PercClose
 
 The percentage the closing order of a new trade should be set away from the entry, e.g. the percentage of profit you would like to see per trade.
 
 Example:
-`1` = 1%
-Market entry: 10.000
-Limit close:  10.100
+* `1` = 1%
+* Market entry: 10.000
+* Limit close:  10.100
 
 
 ### TakeProfitIn
