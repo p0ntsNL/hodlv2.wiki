@@ -60,6 +60,7 @@ Please keep in mind that the `DEBUG` level requires even more storage. If you wo
 
 The bot can send push notifications to your (mobile) devices through any of the supported providers.
 
+Supported providers:
 * [Pushover](https://pushover.net)
 
 The bot sends trade and profit updates.
@@ -76,13 +77,32 @@ If you've cloned the code through git as stated in the [install documentation](h
 
 ## VALIDATE CONFIG
 
+The configuration in `config.yaml` is validated by the `schema` library.
+
+It basically validates whether or not the configuration file is constructed in a way so that it is valid for inclusion.
+
 ## LOAD CONFIG
+
+After validation, the bot iterating begins.
+
+The configuration file (config.yaml) is loaded and the bot can proceed its work.
 
 ## EXCHANGE DATA
 
+Several API calls are done towards the exchange to retrieve a number of different data sets to be used by the bot in each iteration.
+
 ### Get open orders
 
+A list of open orders is retrieved from the exchange, this list is used for:
+
+* [#Max trades check]
+* [#Open orders check]
+
 ### Get closed orders
+
+A list of recently closed orders is retrieved from the exchange, this list is used for:
+
+* [#CHECK PROFITS]
 
 ### Get balances
 
@@ -94,11 +114,15 @@ If you've cloned the code through git as stated in the [install documentation](h
 
 ### Max trades check
 
+Checks if the open order count is higher than the maximum allowed trades for the market.
+
 ### Trade value check
 
 ### Next price reset check
 
 ### Open orders check
+
+Checks if there are any open orders, if not the bot is allowed to initiate a (new) trade.
 
 ## INITIATE TRADE
 
