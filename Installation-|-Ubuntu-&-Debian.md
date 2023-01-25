@@ -112,6 +112,8 @@ Your terminal should now be back to normal.
 env/bin/python3 hodlv2/main.py
 ```
 
+If everything is ok, you should see the following message in your console: `Starting HODLv2 <version>`
+
 #### Start the bot with systemd
 
 In the root of the repository, you can find `hodlv2-bot.service` and `hodlv2-web.service`. Move these over to systemd, update the paths, reload the daemon and start the bot through systemd.
@@ -135,4 +137,4 @@ systemctl start hodlv2-bot
 systemctl start hodlv2-web
 ```
 
-If everything is ok, you should see the following message in your console: `Starting HODLv2 <version>`
+If everything is ok, you should see the following message in your syslog: `Starting HODLv2 <version>`
