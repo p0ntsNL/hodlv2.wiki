@@ -11,13 +11,15 @@ Jump to your environment specific guide here:
 - [Windows](#windows) (coming soon)
 - [Docker](#docker) (coming soon)
 
-## Ubuntu / Debian / Raspbian
-
 > :warning: **Version considerations**
 > 
 > When cloning the repository, the default working branch is 'main', this branch contains the latest stable release of HODLv2.
 You may also choose to use the 'develop' branch, which contains all new features but could include bugs that can break the system.
 Use the 'develop' branch with caution.
+
+## Ubuntu / Debian / Raspbian
+
+The following guide can be used for installation on Ubuntu, Debian or Raspbian.
 
 ### Requirements
 
