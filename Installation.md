@@ -68,8 +68,6 @@ git checkout develop
 
 From the project directory, run the following commands to install, create and activate a virtual environment.
 
-Install virtualenv
-
 ```
 #install virtualenv
 pip3 install virtualenv
@@ -87,9 +85,12 @@ You should notice that your terminal path includes env, signifying an activated 
 
 ### Install the required pip3 dependencies
 
-Now install all the desired pip3 dependencies inside your isolated virtual environment with the following command:
+Now you can install the desired pip3 dependencies inside your isolated virtual environment:
 
-```pip3 install -r requirements.txt```
+```
+# install pip3 requirements
+pip3 install -r requirements.txt
+```
 
 
 ## MacOS
