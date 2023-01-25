@@ -2,17 +2,9 @@
 
 # Installation
 
-This page explains how to prepare your desired environment to run the bot.
-
-Jump to your environment specific guide here:
+Jump to your environment specific installation guide here:
 
 - [Ubuntu / Debian](https://github.com/p0ntsNL/hodlv2/wiki/Installation-%7C-Ubuntu-&-Debian)
 - MacOS (coming soon)
 - Windows (coming soon)
 - Docker (coming soon)
-
-> :warning: **Version considerations**
-> 
-> When cloning the repository, the default working branch is 'main', this branch contains the latest stable release of HODLv2.
-You may also choose to use the 'develop' branch, which contains all new features but could include bugs that can break the system.
-Use the 'develop' branch with caution.
