@@ -90,6 +90,13 @@ You should notice that your terminal path includes env, signifying an activated 
 
 ```(env) p0nts@odroid:~/home/p0nts/hodlv2/#```
 
+### Install the required pip3 dependencies
+
+Now install all the desired pip3 dependencies inside your isolated virtual environment with the following command:
+
+```pip3 install -r requirements.txt```
+
+
 ## MacOS
 
 Coming soon
