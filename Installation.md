@@ -78,7 +78,8 @@ pip3 install virtualenv
 python3 -m venv env
 
 # activate virtual env
-source env/bin/activate```
+source env/bin/activate
+```
 
 You should notice that your terminal path includes env, signifying an activated virtual environment.
 
