@@ -112,9 +112,9 @@ Your terminal should now be back to normal.
 
 `p0nts@mac:~/home/p0nts/hodlv2/#`
 
-### Run the bot
+### Now you can run the bot
 
-Last but not least, you can now run the bot from the root of the projects directory.
+#### Start the bot manually or in a screen session
 
 ```
 env/bin/python3 hodlv2/main.py
