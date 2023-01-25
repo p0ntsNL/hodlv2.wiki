@@ -98,6 +98,16 @@ pip3 install -r requirements.txt
 
 You are now finished, the virtual environment is equipped with everything it needs to run the bot. You can deactivate the virtual environment by running `deactivate`.
 
+Your terminal should now be back to normal.
+
+```
+#from
+(env) p0nts@odroid:~/home/p0nts/hodlv2/#
+
+#to
+p0nts@odroid:~/home/p0nts/hodlv2/#
+```
+
 Last but not least, you can now run the bot.
 
 ```
