@@ -6,7 +6,7 @@ This page explains how to prepare your desired environment to run the bot.
 
 Jump to your environment specific guide here:
 
-- [Ubuntu / Debian / Raspbian](https://github.com/p0ntsNL/hodlv2/wiki/Installation---Debian---Ubuntu---Raspbian)
+- [Ubuntu / Debian](https://github.com/p0ntsNL/hodlv2/wiki/Installation-%7C-Ubuntu-&-Debian)
 - MacOS (coming soon)
 - Windows (coming soon)
 - Docker (coming soon)
