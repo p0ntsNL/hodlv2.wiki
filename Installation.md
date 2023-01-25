@@ -28,7 +28,7 @@ Before installing HODLv2, you need to install some additional requirements:
 
 ### OS version recommendations
 
-Unless you know what you are doing... make sure to install at least the following versions, which have python3.8 or higher already pre-installed to the system.
+Unless you know what you are doing... make sure to install at least the following OS versions, which have python3.8 or higher already pre-installed to the system.
 
 - Debian Bullseye or higher
 - Ubuntu 20.04 or higher
