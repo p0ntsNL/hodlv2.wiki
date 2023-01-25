@@ -92,6 +92,20 @@ Now you can install the desired pip3 dependencies inside your isolated virtual e
 pip3 install -r requirements.txt
 ```
 
+### Deactivate the virtual environment and run the bot
+
+You are now finished, the virtual environment is equipped with everything it needs to run the bot. You can deactivate the virtual environment by running `deactivate`.
+
+Last but not least, you can now run the bot.
+
+```
+# Run this command from the projects directory
+env/bin/python3 hodlv2/main.py
+```
+
+If everything is ok, you should see the following message in your console:
+
+```Starting HODLv2 2023.1```
 
 ## MacOS
 
