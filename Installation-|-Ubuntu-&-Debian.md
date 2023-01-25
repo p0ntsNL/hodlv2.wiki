@@ -104,12 +104,35 @@ Your terminal should now be back to normal.
 
 `p0nts@odroid:~/home/p0nts/hodlv2/#`
 
-### Run the bot
+### Run the bot manually or in a screen
 
 Last but not least, you can now run the bot from the root of the projects directory.
 
 ```
 env/bin/python3 hodlv2/main.py
+```
+
+### Run the bot with systemctl
+
+In the root of the repository, you can find `hodlv2-bot.service` and `hodlv2-web.service`. Move these over to systemd, update the paths, reload the daemon and start the bot through systemd.
+
+```
+# move service files to the correct directory
+cp hodlv2-bot.service /etc/systemd/system/hodlv2-bot.service
+cp hodlv2-web.service /etc/systemd/system/hodlv2-web.service
+
+# edit WorkingDirectory / Environment / ExecStart in both files
+vi /etc/systemd/system/hodlv2-bot.service
+vi /etc/systemd/system/hodlv2-web.service
+
+# reload systemd daemon
+systemctl daemon-reload
+
+# Start the bot
+systemctl start hodlv2-bot
+
+# Start the webinterface (0.0.0.0:8080)
+systemctl start hodlv2-web
 ```
 
 If everything is ok, you should see the following message in your console: `Starting HODLv2 <version>`
