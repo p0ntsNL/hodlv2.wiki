@@ -68,21 +68,21 @@ git checkout develop
 From the project directory, run the following command to install and create a virtual environment.
 
 Install virtualenv
-`pip3 install virtualenv`
+```pip3 install virtualenv```
 
 Create virtualenv
-`python3 -m venv env`
+```python3 -m venv env```
 
 There should now be a `env` directory inside of the HODLv2 project directory, for example:
-`~/home/p0nts/hodlv2/env`
+```~/home/p0nts/hodlv2/env```
 
 ### Activate the virtual environment
 
 To activate the virtual environment, run:
-`source env/bin/activate`
+```source env/bin/activate```
 
 You should notice that your terminal path includes env, signifying an activated virtual environment.
-`(env) p0nts@odroid:~/home/p0nts/hodlv2/#`
+```(env) p0nts@odroid:~/home/p0nts/hodlv2/#```
 
 ## MacOS
 
