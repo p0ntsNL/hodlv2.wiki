@@ -54,12 +54,24 @@ You can now clone HODLv2 into your desired project directory from the [hodlv2 Gi
 
 # for stable (main)
 git clone https://github.com/p0ntsnl/hodlv2.git
+cd hodlv2
+git checkout main # should be already checked in
 
 # for unstable (develop)
 git clone https://github.com/p0ntsnl/hodlv2.git
 cd hodlv2
 git checkout develop
 ```
+
+### Install and create a virtual environment
+
+From the project directory, run the following command to create a 
+
+Install virtualenv
+`pip3 install virtualenv`
+
+Create virtualenv
+`python3 -m venv env`
 
 ## MacOS
 
