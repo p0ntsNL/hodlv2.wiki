@@ -76,6 +76,14 @@ Create virtualenv
 There should now be a `env` directory inside of the HODLv2 project directory, for example:
 `~/home/p0nts/hodlv2/env`
 
+### Activate the virtual environment
+
+To activate the virtual environment, run:
+`source env/bin/activate`
+
+You should notice that your terminal path includes env, signifying an activated virtual environment.
+`(env) p0nts@odroid:~/home/p0nts/hodlv2/#`
+
 ## MacOS
 
 Coming soon
