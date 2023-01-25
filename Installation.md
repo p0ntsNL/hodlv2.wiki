@@ -65,13 +65,16 @@ git checkout develop
 
 ### Install and create a virtual environment
 
-From the project directory, run the following command to create a 
+From the project directory, run the following command to install and create a virtual environment.
 
 Install virtualenv
 `pip3 install virtualenv`
 
 Create virtualenv
 `python3 -m venv env`
+
+There should now be a `env` directory inside of the HODLv2 project directory, for example:
+`~/home/p0nts/hodlv2/env`
 
 ## MacOS
 
