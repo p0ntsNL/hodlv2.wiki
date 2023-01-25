@@ -13,12 +13,14 @@ The following guide can be used for installation on Ubuntu or Debian.
 7. Deactivate virtual environment
 8. Run the bot
 
-### MongoDB
+### Install MongoDB
 
 We use MongoDB as the backend database for all trade and market data, make sure to install MongoDB on your system before continuing.
 
 - [Ubuntu](https://www.mongodb.com/docs/manual/tutorial/install-mongodb-on-ubuntu/)
 - [Debian](https://www.mongodb.com/docs/manual/tutorial/install-mongodb-on-debian/)
+
+Make sure MongoDB is running upon continuing.
 
 ### OS version recommendations
 
