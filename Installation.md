@@ -13,7 +13,7 @@ Jump to your environment specific guide here:
 ## Linux / MacOS / Raspberry (arm64)
 
 ```
-** Version considerations **
+:warning: Version considerations :warning:
 When cloning the repository, the default working branch is 'main', this branch contains the latest stable release of HODLv2.
 You may also choose to use the 'develop' branch, which contains all new features but could include bugs that can break the system.
 Use the 'develop' branch with caution.
