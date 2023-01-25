@@ -100,10 +100,7 @@ You are now finished, the virtual environment is equipped with everything it nee
 
 Your terminal should now be back to normal.
 
-From:
-(env) p0nts@odroid:~/home/p0nts/hodlv2/#
-To:
-p0nts@odroid:~/home/p0nts/hodlv2/#
+`p0nts@odroid:~/home/p0nts/hodlv2/#`
 
 Last but not least, you can now run the bot from the root of the projects directory.
 
