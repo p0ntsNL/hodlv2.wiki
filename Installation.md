@@ -85,7 +85,7 @@ You should notice that your terminal path includes env, signifying an activated 
 
 ```(env) p0nts@odroid:~/home/p0nts/hodlv2/#```
 
-### Install the required pip3 dependencies
+### Install the required pip3 dependencies into the virtual environment
 
 Now you can install the desired pip3 dependencies inside your isolated virtual environment:
 
