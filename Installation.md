@@ -11,7 +11,7 @@ Jump to your environment specific guide here:
 - [Windows](#windows) (coming soon)
 - [Docker](#docker) (coming soon)
 
-## Linux / MacOS / Raspbian (arm64)
+## Linux / MacOS / Raspbian
 
 > :warning: **Version considerations**:
 > When cloning the repository, the default working branch is 'main', this branch contains the latest stable release of HODLv2.
