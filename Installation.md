@@ -100,24 +100,18 @@ You are now finished, the virtual environment is equipped with everything it nee
 
 Your terminal should now be back to normal.
 
-```
 #from
 (env) p0nts@odroid:~/home/p0nts/hodlv2/#
-
 #to
 p0nts@odroid:~/home/p0nts/hodlv2/#
-```
 
-Last but not least, you can now run the bot.
+Last but not least, you can now run the bot from the root of the projects directory.
 
 ```
-# Run this command from the projects directory
 env/bin/python3 hodlv2/main.py
 ```
 
-If everything is ok, you should see the following message in your console:
-
-```Starting HODLv2 2023.1```
+If everything is ok, you should see the following message in your console: `Starting HODLv2 <version>`
 
 ## MacOS
 
