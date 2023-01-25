@@ -1,13 +1,24 @@
-## Ubuntu / Debian / Raspbian
+## Ubuntu / Debian
 
-The following guide can be used for installation on Ubuntu, Debian or Raspbian.
+The following guide can be used for installation on Ubuntu or Debian.
 
-### Requirements
+### Steps
 
-Before installing HODLv2, you need to install some additional requirements:
+1. Install MongoDB
+2. Make sure Python 3.8 or higher is installed
+3. Install dependencies
+4. Clone the repository
+5. Install, create and activate a virtual environment
+6. Install pip requirements
+7. Deactivate virtual environment
+8. Run the bot
 
-- [Python >= 3.8.x](https://docs.python-guide.org/starting/installation/)
-- [MongoDB](https://www.mongodb.com/docs/manual/administration/install-community/)
+### MongoDB
+
+We use MongoDB as the backend database for all trade and market data, make sure to install MongoDB on your system before continuing.
+
+- [Ubuntu](https://www.mongodb.com/docs/manual/tutorial/install-mongodb-on-ubuntu/)
+- [Debian](https://www.mongodb.com/docs/manual/tutorial/install-mongodb-on-debian/)
 
 ### OS version recommendations
 
@@ -75,13 +86,15 @@ Now you can install the desired pip3 dependencies inside your isolated virtual e
 pip3 install -r requirements.txt
 ```
 
-### Deactivate the virtual environment and run the bot
+### Deactivate the virtual environment
 
 You are now finished, the virtual environment is equipped with everything it needs to run the bot. You can deactivate the virtual environment by running `deactivate`.
 
 Your terminal should now be back to normal.
 
 `p0nts@odroid:~/home/p0nts/hodlv2/#`
+
+### Run the bot
 
 Last but not least, you can now run the bot from the root of the projects directory.
 
