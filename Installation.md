@@ -6,7 +6,7 @@ This page explains how to prepare your desired environment to run the bot.
 
 Jump to your desired environment specific guide here:
 
-- [Linux / MacOS / Raspberry (arm64)](#linux-macos-raspberry-arm64)
+- [Linux / MacOS / Raspberry (arm64)](#linux--macos--raspberry-arm64)
 - [Windows](#windows) (coming soon)
 - [Docker](#docker) (coming soon)
 
