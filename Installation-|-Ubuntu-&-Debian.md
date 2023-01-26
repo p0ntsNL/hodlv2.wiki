@@ -109,6 +109,10 @@ Your terminal should now be back to normal.
 #### Start the bot manually or in a screen session
 
 ```
+# add project directory to PYTHONPATH
+export PYTHONPATH=$PYTHONPATH:<path_to_hodlv2>
+
+# start bot
 env/bin/python3 hodlv2/main.py
 ```
 
