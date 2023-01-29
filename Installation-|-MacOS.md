@@ -123,7 +123,7 @@ export PYTHONPATH=$PYTHONPATH:<path_to_hodlv2>
 # start bot
 env/bin/python3 hodlv2/main.py
 
-# Start the web-interface (default: 0.0.0.0:8080)
+# Start the web-interface
 env/bin/python3 hodlv2/web/run.py
 ```
 
