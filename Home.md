@@ -14,6 +14,10 @@ You should only configure your bot with cryptocurrencies you believe in, because
 
 ![HODLv2 flowchart](https://user-images.githubusercontent.com/25501135/213145451-2a446a40-5ea4-4064-975a-7436abf7425f.svg)
 
+# How does it look?
+
+<img width="50%" src="https://user-images.githubusercontent.com/25501135/215349078-61e46196-ecf3-464f-80ee-530f95148513.png">
+
 ## START
 
 ### Load libraries
