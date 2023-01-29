@@ -6,9 +6,9 @@ The configuration of HODLv2 is very easy and straight forward, we intent to keep
 
 ## config.py
 
-The web-interface, MongoDB and logging configuration is hold by the `config.py` file which is located in the HODLv2 directory, for normal users this file should not be touched.
+The web-interface, MongoDB and logging configuration is hold by the `config.py` file which is located in the HODLv2 directory... most average users should not touch this file unless they know what they are doing.
 
-Updating this configuration file is for advanced users only, changes to the configuration file are not picked up automatically and require a restart of either the bot or the web-interface.
+Updating this file is for advanced users only, changes to the file are not picked up automatically and require a restart of either the bot or the web-interface.
 
 ```
 # MongoDB host settings  (default: 127.0.0.1:27017)
