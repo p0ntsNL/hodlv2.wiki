@@ -114,9 +114,15 @@ export PYTHONPATH=$PYTHONPATH:<path_to_hodlv2>
 
 # start bot
 env/bin/python3 hodlv2/main.py
+
+# Start the web-interface (default: 0.0.0.0:8080)
+env/bin/python3 hodlv2/web/run.py
 ```
 
-If everything is ok, you should see the following message in your console: `Starting HODLv2 <version>`
+If everything is ok:
+
+- You should see the following message in your console: `Starting HODLv2 <version>`
+- You should be able to visit the web-interface through: http://localhost:8080 (or different if you've updated config.py)
 
 #### Start the bot with systemd
 
@@ -137,8 +143,11 @@ systemctl daemon-reload
 # Start the bot
 systemctl start hodlv2-bot
 
-# Start the webinterface (0.0.0.0:8080)
+# Start the web-interface (default: 0.0.0.0:8080)
 systemctl start hodlv2-web
 ```
 
-If everything is ok, you should see the following message in your syslog: `Starting HODLv2 <version>`
+If everything is ok:
+
+- You should see the following message in your console: `Starting HODLv2 <version>`
+- You should be able to visit the web-interface through: http://localhost:8080 (or different if you've updated config.py)
