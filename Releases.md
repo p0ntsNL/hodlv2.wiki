@@ -27,3 +27,5 @@
 - Remove vendor files, use CDN instead.
 - MongoDB find and count_documents queries updated to support latest version.
 - Fixed a bug where the bot would make one extra trade after hitting the max trades threshold (Thanks Dennis)
+
+## 05/01/2023 - HODLv2 2023.1: Initial release
