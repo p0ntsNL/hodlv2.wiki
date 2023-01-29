@@ -4,7 +4,21 @@
 
 The configuration of HODLv2 is very easy and straight forward, we intent to keep it this way.
 
-The configuration is hold by the `config/config.yaml` file, and can be changed at any time with your favorite (text) editor. 
+The web-interface, MongoDB and logging configuration is hold by the `config.py` file, and can be changed at any time with your favorite (text) editor. 
+Updating this configuration file is for advanced users only.
+```
+# MongoDB host settings  (default: 127.0.0.1:27017)
+MONGODB_HOST = "127.0.0.1"
+MONGODB_PORT = 27017
+
+# Webinterface settings (default: 0.0.0.0:8080)
+WEB_HOST = "0.0.0.0"
+WEB_PORT = 8080
+WEB_FLASK_SECRET = "update-this-secret-for-session-security"
+
+# Logging settings
+LOGLEVEL = "INFO"
+```
 
 If you are configuring HODLv2 for the first time, you need to copy `config/config.example.yaml` to `config/config.yaml` first.
 
