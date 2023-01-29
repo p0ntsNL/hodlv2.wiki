@@ -45,8 +45,6 @@ Please make sure to set the required permissions on your API keys before adding 
 
 Note: It is recommended to use the IP whitelist option if your desired exchange allows this. Refer to the exchange API documentation for more information about this.
 
-<img width="513" alt="Screenshot 2023-01-29 at 19 43 55" src="https://user-images.githubusercontent.com/25501135/215348688-573063b5-0276-4f61-b16a-28f19f6c99ec.png">
-
 #### Exchange
 
 The name of the exchange which has to be listed in the [supported exchanges](https://github.com/ccxt/ccxt/#supported-cryptocurrency-exchange-markets) list of ccxt.
@@ -68,8 +66,6 @@ Some exchanges require an additional password to be set like Coinbase and Okex, 
 ### Pushover settings
 
 Pushover makes it easy to get real-time notifications on your Android, iPhone, iPad, and Desktop (Android Wear and Apple Watch, too!)
-
-<img width="512" alt="Screenshot 2023-01-29 at 19 44 57" src="https://user-images.githubusercontent.com/25501135/215348743-3f07edb2-9499-4b9e-87a3-e38759c90290.png">
 
 #### Enabled
 
