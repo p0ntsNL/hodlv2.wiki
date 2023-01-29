@@ -143,7 +143,7 @@ systemctl daemon-reload
 # Start the bot
 systemctl start hodlv2-bot
 
-# Start the web-interface (default: 0.0.0.0:8080)
+# Start the web-interface
 systemctl start hodlv2-web
 ```
 
