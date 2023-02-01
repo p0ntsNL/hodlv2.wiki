@@ -56,9 +56,7 @@ brew install git
 
 > :warning: **Version considerations**
 > 
-> When cloning the repository, the default working branch is 'main', this branch contains the latest stable release of HODLv2.
-You may also choose to use the 'develop' branch, which contains all new features but could include bugs that can break the system.
-Use the 'develop' branch with caution.
+> When cloning the repository, the default working branch is 'main', this branch contains the latest stable release of HODLv2. You may also choose to use a feature branch, which contains all new features but could include bugs that can break the system. Use feature branches with caution.
 
 You can now clone HODLv2 into your desired project directory from the [hodlv2 GitHub repository](https://github.com/p0ntsnl/hodlv2):
 
@@ -69,11 +67,6 @@ You can now clone HODLv2 into your desired project directory from the [hodlv2 Gi
 git clone https://github.com/p0ntsnl/hodlv2.git
 cd hodlv2
 git checkout main # should be already checked in
-
-# for unstable (develop)
-git clone https://github.com/p0ntsnl/hodlv2.git
-cd hodlv2
-git checkout develop
 ```
 
 ### Install, create and activate a virtual environment
