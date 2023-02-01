@@ -10,13 +10,13 @@ The idea is pretty simple, and you should only be asking yourself one question: 
 
 You should only configure your bot with cryptocurrencies you believe in, because then you don’t mind holding this cryptocurrency in your portfolio if the market turns bearish (for a longer period of time). HODLing trades in loss would be exactly the same as directly adding it to your HODL portfolio and wait for the price to rise again, but then without the possibility to increase its value. Therefore, we do not use stoploss to accept losses, instead we embrace the bear market and wait for the bot to sell in profit when it can.
 
-# How does it work?
-
-![HODLv2 flowchart](https://user-images.githubusercontent.com/25501135/213145451-2a446a40-5ea4-4064-975a-7436abf7425f.svg)
-
 # How does it look?
 
 ![<img src="https://user-images.githubusercontent.com/25501135/215349078-61e46196-ecf3-464f-80ee-530f95148513.png">](https://user-images.githubusercontent.com/25501135/215349078-61e46196-ecf3-464f-80ee-530f95148513.png)
+
+# How does it work?
+
+![HODLv2 flowchart](https://user-images.githubusercontent.com/25501135/213145451-2a446a40-5ea4-4064-975a-7436abf7425f.svg)
 
 ## START
 
