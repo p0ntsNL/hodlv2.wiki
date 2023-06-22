@@ -1,4 +1,4 @@
-### [Home](https://github.com/p0ntsNL/hodlv2/wiki) · [Installation](https://github.com/p0ntsNL/hodlv2/wiki/Installation) · [Configuration](https://github.com/p0ntsNL/hodlv2/wiki/Configuration) · [Releases](https://github.com/p0ntsNL/hodlv2/wiki/Releases)
+### [Home](https://github.com/p0ntsNL/hodlv2/wiki) · [Installation](https://github.com/p0ntsNL/hodlv2/wiki/Installation) · [Configuration](https://github.com/p0ntsNL/hodlv2/wiki/Configuration) · [Releases](https://github.com/p0ntsNL/hodlv2/releases)
 
 # Configuration
 
