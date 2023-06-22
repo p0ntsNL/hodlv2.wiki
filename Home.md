@@ -66,6 +66,7 @@ The bot can send push notifications to your (mobile) devices through any of the 
 
 Supported providers:
 * [Pushover](https://pushover.net)
+* [Pushbullet](https://pushbullet.com)
 
 The bot sends trade and profit updates.
 
